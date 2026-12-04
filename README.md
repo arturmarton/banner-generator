@@ -1,3 +1,5 @@
+![Banner Generator](https://artur-banner-generator.vercel.app/?project=banner-generator&version=v0.1.0)
+
 # Banner Generator
 
 A Hono service that generates SVG banners for project READMEs, documentation, and websites. The service reads project metadata and artwork from `projects/` and embeds both images in each banner.
