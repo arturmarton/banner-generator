@@ -25,7 +25,7 @@ Put the display name and description in `project.json`.
 }
 ```
 
-Add one image named `background` and one named `icon`, each with a `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, or `.svg` extension. The background fills the 734 × 200 banner, and the icon fits in a square on the right. Keep `projects/` alongside `dist/` when deploying the built service.
+Add one image named `background` and one named `icon`, each with a `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, or `.svg` extension. The background fills the 900 × 200 banner, and the icon fits in a square on the right. Keep `projects/` alongside `dist/` when deploying the built service.
 
 Both images are embedded in the SVG. Anyone who can access a banner can retrieve its artwork from the SVG.
 
@@ -37,9 +37,9 @@ Run `pnpm install` and `pnpm dev` to try the included example.
 http://localhost:3000/?project=example&version=v1.0.0
 ```
 
-| Parameter | Description |
-| --- | --- |
-| `project` | Required folder name under `projects/`. |
+| Parameter | Description                                                               |
+| --------- | ------------------------------------------------------------------------- |
+| `project` | Required folder name under `projects/`.                                   |
 | `version` | Optional version badge text. Omit it or leave it empty to hide the badge. |
 
 Use the deployed service URL to embed a banner in Markdown.

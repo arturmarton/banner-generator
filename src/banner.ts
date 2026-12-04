@@ -17,8 +17,13 @@ function svgText(value: string, maxLength: number): string {
 }
 
 export function renderBanner(project: Project, version: string): string {
-  const width = 734;
+  const width = 900;
   const height = 200;
+  const iconSize = 103;
+  const iconX = width - 31 - iconSize;
+  const badgeWidth = 99;
+  const badgeCenter = iconX + iconSize / 2;
+  const textWidth = iconX - 100;
   const title = svgText(project.name, 80);
   const description = svgText(project.description, 160);
   const versionText = svgText(version, 30);
@@ -30,15 +35,15 @@ export function renderBanner(project: Project, version: string): string {
       : "";
   const badge = versionText
     ? `
-  <rect x="602" y="18" width="99" height="37" rx="7" fill="#251d28" stroke="${badgeBorder}"/>
-  <text x="651.5" y="43" text-anchor="middle" fill="${badgeText}" font-family="Arial, sans-serif" font-size="21" font-weight="700"${fit(versionText, 7, 85)}>${versionText}</text>`
+  <rect x="${badgeCenter - badgeWidth / 2}" y="18" width="${badgeWidth}" height="37" rx="7" fill="#251d28" stroke="${badgeBorder}"/>
+  <text x="${badgeCenter}" y="43" text-anchor="middle" fill="${badgeText}" font-family="Arial, sans-serif" font-size="21" font-weight="700"${fit(versionText, 7, 85)}>${versionText}</text>`
     : "";
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="banner-title banner-description">
   <title id="banner-title">${title}</title><desc id="banner-description">${description}</desc>
   ${renderBackground(project.backgroundHref, width, height)}${badge}
-  <text x="33" y="119" fill="${text}" font-family="Georgia, serif" font-size="50" font-weight="700"${fit(title, 19, 500)}>${title}</text>
-  <text x="35" y="149" fill="${muted}" font-family="Arial, sans-serif" font-size="18"${fit(description, 55, 500)}>${description}</text>
-  <image href="${project.iconHref}" x="600" y="75" width="103" height="103" preserveAspectRatio="xMidYMid meet"/>
+  <text x="33" y="119" fill="${text}" font-family="Georgia, serif" font-size="50" font-weight="700"${fit(title, 25, textWidth)}>${title}</text>
+  <text x="35" y="149" fill="${muted}" font-family="Arial, sans-serif" font-size="18"${fit(description, 73, textWidth)}>${description}</text>
+  <image href="${project.iconHref}" x="${iconX}" y="75" width="${iconSize}" height="${iconSize}" preserveAspectRatio="xMidYMid meet"/>
 </svg>`;
 }
