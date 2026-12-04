@@ -32,3 +32,5 @@ app.get("/", async (c) => {
     return c.json({ error: "Unable to generate project banner" }, 500);
   }
 });
+
+export default app;
