@@ -27,6 +27,8 @@ Put the display name and description in `project.json`.
 
 Add one image named `background` and one named `icon`, each with a `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, or `.svg` extension. The background fills the 900 × 200 banner, and the icon fits in a square on the right. Keep `projects/` alongside `dist/` when deploying the built service.
 
+For SVG backgrounds, set `preserveAspectRatio="xMidYMid slice"` on the root `<svg>` so the artwork fills the banner when their aspect ratios differ.
+
 Both images are embedded in the SVG. Anyone who can access a banner can retrieve its artwork from the SVG.
 
 ## Request a banner
