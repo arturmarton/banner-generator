@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 734 200">
+  <defs>
+    <radialGradient id="forest" cx="82%" cy="78%" r="65%">
+      <stop stop-color="#315a48"/>
+      <stop offset="1" stop-color="#111c17"/>
+    </radialGradient>
+  </defs>
+  <rect width="734" height="200" fill="url(#forest)"/>
+  <g fill="none" stroke="#a0d4b5" stroke-opacity=".2">
+    <path d="M484 200c40-103 119-157 241-162"/>
+    <path d="M514 200c36-84 109-132 220-141"/>
+    <path d="M548 200c31-65 93-106 186-117"/>
+  </g>
+</svg>

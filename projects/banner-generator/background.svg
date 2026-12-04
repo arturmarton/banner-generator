@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 734 200">
+  <defs>
+    <linearGradient id="teal" x2="100%" y2="48%">
+      <stop stop-color="#172735"/>
+      <stop offset="1" stop-color="#376859"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#cce5d8" stroke-opacity=".18"/>
+    </pattern>
+  </defs>
+  <rect width="734" height="200" fill="url(#teal)"/>
+  <rect width="734" height="200" fill="url(#grid)"/>
+</svg>
